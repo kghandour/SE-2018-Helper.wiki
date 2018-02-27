@@ -11,7 +11,8 @@ This is basic HTML edit as you want
 1. Access the `frontend folder --> src --> app --> dashboard
 2. You will find 4 files
 * dashboard-menu.ts This one is responsible for the left sidebar of the module. Each major module will have a different sidebar as you wish. To add a new item in the side bar you can add a new entry to the json array.
-`{ title: 'Dashboard', icon: 'nb-home', link: '/dashboard', home: true },
+```
+{ title: 'Dashboard', icon: 'nb-home', link: '/dashboard', home: true },
 
 
   {
@@ -39,6 +40,7 @@ This is basic HTML edit as you want
 // End the file here
 
 ];
+```
 
 * dashboard-routing.module.ts The concept of routing is what you type in the URL in your browser. In the children section you define what the links to your SUBMODULES
 `
