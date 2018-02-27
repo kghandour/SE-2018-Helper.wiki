@@ -9,7 +9,7 @@ https://github.com/omardoma/se2018
 
 ### You DO NOT need to clone the other repos IF YOUR TUTORIAL REPO INCLUDES THEM
 
-After installing all the programs, clone THIS tutorial repo (or pull the changes) to a location that you know well and EASY to access (Ex. Desktop or Documents)
+After installing all the programs, clone YOUR tutorial repo (or pull the changes) to a location that you know well and EASY to access (Ex. Desktop or Documents)
 
 In order to get started you need to learn how to use CMDER (if you are on windows) OR the terminal if you are on ubuntu/mac.
 1. Start the database (Mongo) 
