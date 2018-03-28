@@ -57,10 +57,10 @@ What else can you add?
 You can find a list of the keys here: https://akveo.github.io/nebular/#/docs/themes/default
 
 But basically, 
-1.header-* edits header properties
-2.layout-* edits the main part of the page properties
-3.footer-* edits the footer properties
-4.font-* edits the fonts properties
+1. header-* edits header properties
+2. layout-* edits the main part of the page properties
+3. footer-* edits the footer properties
+4. font-* edits the fonts properties
 
 And:
 1. *-bg changes the background
